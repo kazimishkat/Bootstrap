@@ -1,0 +1,91 @@
+#logo {
+  width: 15%;
+  height: 12vh;
+}
+#megalogo {
+  width: 100%;
+  height: 4vh;
+}
+#bgimgtext {
+  bottom: 60px;
+  left: 30px;
+  font-weight: bold;
+}
+#section1card1 {
+  margin-top: 35px;
+}
+.section1-img:hover {
+  border: 5px rgb(0, 153, 255);
+}
+.topbutton:hover {
+  background-color: white;
+  color: black;
+}
+.sec3pic {
+  height: 90vh;
+}
+.section4pic {
+  height: 20vh;
+  width: 90%;
+}
+.sec6-card {
+  border-radius: 3px;
+  box-shadow: 0 4px 8px 4px rgba(0, 0, 0, 0.2),
+    4px 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.hover-effect:hover {
+  background-color: rgb(241, 31, 31);
+  color: rgb(255, 255, 255);
+}
+
+/* nav menu transition */
+.sec1-link {
+  position: relative; /* Essential for positioning the pseudo-element relative to the link */
+  text-decoration: none; /* Remove default underline */
+  color: #000; /* Example text color */
+}
+
+.sec1-link::after {
+  content: "";
+  position: absolute;
+  width: 0; /* Starts as invisible */
+  height: 2px; /* Thickness of the underline */
+  display: block;
+  margin: 0 auto; /* Centers the pseudo-element */
+  background: #007bff; /* Bootstrap blue color */
+  transition: width 0.3s ease-in-out; /* Smooth transition for the width property */
+  bottom: -5px; /* Position below the text */
+  left: 0; /* Align left */
+}
+
+.sec1-link:hover::after {
+  width: 100%; /* Expands to full width on hover */
+}
+
+/* searchbox */
+/* Custom CSS to hide and style the search input */
+#searchInput {
+  width: 0;
+  opacity: 0;
+  transition: width 0.5s ease, opacity 0.5s ease;
+}
+
+#searchInput.search-expanded {
+  width: 200px; /* Adjust width as needed */
+  opacity: 1;
+}
+/* section 6 card transition */
+.sec6-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.sec6-card:hover {
+  transform: translateY(-5px); /* উপরে উঠবে */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* shadow effect */
+}
+/* .sec6-btn {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.sec6-btn {
+  background-color: #ff5722; 
+  color: #fff; 
+} */
